@@ -24,56 +24,8 @@
     <link rel="stylesheet" href="assets/css/main.css">
     <link rel="stylesheet" href="assets/css/academicons.css"/>
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" integrity="sha512-MoRNloxbStBcD8z3M/2BmnT+rg4IsMxPkXaGh2zD6LGNNFE80W3onsAhRcMAMrSoyWL9xD7Ert0men7vR8LUZg==" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/site.css">
     <meta http-equiv="cleartype" content="on">
-    <style>
-      /* Research vision diagram */
-      .rv { margin: 0 0 1.6em; padding: 1.3em 1.3em 1.2em; border: 1px solid #e5e8ea; border-radius: 12px; background: #fff; text-align: center; color: #494e52; line-height: 1.35; }
-      .rv svg { display: block; flex: none; overflow: visible; }
-      .rv-kicker { font-size: .68em; letter-spacing: .1em; text-transform: uppercase; color: #8b9196; }
-      .rv-title { margin-top: .2em; font-size: 1.4em; font-weight: 600; color: #2b2f33; }
-      .rv-title span { font-weight: 400; color: #8b9196; }
-      .rv-lede { margin: .2em 0 .9em; font-size: .78em; color: #5d6368; }
-      .rv-world { padding: .75em 1em; border-radius: 12px; }
-      .rv-real { border: 1px solid #f1dcc8; background: #fdf4ec; }
-      .rv-virtual { border: 1px solid #d5e9f1; background: #eff7fa; }
-      .rv-virtual > .rv-kicker { color: #276b87; }
-      .rv-world-title { margin-top: .1em; font-size: 1.1em; font-weight: 600; color: #2b2f33; }
-      .rv-world-sub { margin-top: .15em; font-size: .78em; color: #5d6368; }
-      .rv-mid { display: grid; grid-template-columns: 1fr minmax(0, 1.85fr) 1fr; align-items: center; gap: .6em; margin: .5em 0; }
-      .rv-flow { display: flex; align-items: center; gap: .55em; font-size: .72em; color: #8b9196; }
-      .rv-flow-up { justify-content: flex-end; }
-      .rv-flow-down { justify-content: flex-start; }
-      .rv-flow small { display: block; margin-top: .3em; font-size: .92em; }
-      .rv-pill { display: inline-block; padding: .3em .85em; border: 1px solid #e1e6e9; border-radius: 999px; background: #fff; font-size: 1.1em; font-weight: 600; color: #5d6368; white-space: nowrap; }
-      .rv-pill-v2r { background: linear-gradient(90deg, #e6f2f8, #fdeee1); color: #3d4246; }
-      .rv-pill-r2s { background: linear-gradient(90deg, #fdeee1, #e6f2f8); color: #3d4246; }
-      .rv-v { color: #276b87; }
-      .rv-r { color: #a8521b; }
-      .rv-agent { padding: .7em .8em; border: 1px solid #e5e8ea; border-radius: 10px; background: #fff; }
-      .rv-agent-title { font-size: .95em; font-weight: 600; color: #2b2f33; }
-      .rv-sims { display: grid; grid-template-columns: 2fr 1fr; gap: .6em; margin-top: .7em; }
-      .rv-group { display: flex; flex-direction: column; padding: .5em; border: 1px dashed #c6dde7; border-radius: 10px; }
-      .rv-group-label { margin-bottom: .45em; font-size: .62em; letter-spacing: .1em; text-transform: uppercase; color: #6b93a4; }
-      .rv-group-row { display: flex; flex: 1; align-items: stretch; gap: .35em; }
-      .rv-group-row > .rv-pillar, .rv-group > .rv-pillar { flex: 1; }
-      .rv-group-row svg { align-self: center; color: #9dbccb; }
-      .rv-pillar { display: flex; flex-direction: column; justify-content: center; padding: .65em .55em; border-radius: 8px; background: #fff; }
-      .rv-pillar-title { font-size: .8em; font-weight: 600; color: #2b2f33; }
-      .rv-pillar-sub { margin-top: .2em; font-size: .72em; color: #6b7176; }
-      @media (max-width: 600px) {
-        .rv { padding: 1.1em .8em 1em; }
-        .rv-title { font-size: 1.2em; }
-        .rv-mid { grid-template-columns: 1fr 1.45fr 1fr; gap: .35em; }
-        .rv-flow.rv-flow-up { flex-direction: column-reverse; }
-        .rv-agent-title { font-size: .85em; }
-        .rv-flow { flex-direction: column; gap: .3em; font-size: .62em; }
-        .rv-pill { padding: .25em .55em; white-space: normal; }
-        .rv-agent { padding: .6em .45em; }
-        .rv-sims { grid-template-columns: 1fr; }
-        .rv-group-row { flex-direction: column; }
-        .rv-group-row svg { margin: .1em 0; transform: rotate(90deg); }
-      }
-    </style>
 
     <!-- <link rel="stylesheet" href="https://academicpages.github.io/assets/css/academicons.css"/> -->
     <!-- <script type="text/x-mathjax-config">
@@ -90,51 +42,51 @@
       <div class="container">
         <div class="collapse navbar-collapse text-left" id="navbarNav">
           <ul class="navbar-nav mr-auto flex-nowrap">
-            <li class="nav-item ">
-              <a class="nav-link" href="#top">
-                <b>Jiatong Xia</b>
-              </a>
-            </li>
+            <li class="nav-item"><a class="nav-link nav-home" href="#top"><b>Jiatong Xia</b></a></li>
+          </ul>
+          <ul class="navbar-nav nav-sections flex-nowrap">
+            <li class="nav-item"><a class="nav-link" href="#Biography">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Vision">Vision</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Publications">Publications</a></li>
+            <li class="nav-item"><a class="nav-link" href="#Talks">Talks</a></li>
           </ul>
         </div>
       </div>
     </nav>
     
-    <div id="main" role="main">
-      <div class="sidebar sticky">
-        <div itemscope itemtype="http://schema.org/Person">
-          <div class="author__avatar"> <img src="img/pic.jpg" class="author__avatar" alt="Jiatong Xia"></div>
-          <div class="author__content">
-            <h3 class="author__name">Jiatong Xia</h3>
-            <p class="author__bio">Ph.D. student @ Australian Institute of Machine Learning <a href="https://www.adelaide.edu.au/aiml/" target="_blank"> (AIML)</a>, Adelaide University </p>
-          </div>
-          <div class="author__urls-wrapper">
-            <!-- <button class="btn btn--inverse">Follow</button> -->
-            <ul class="author__urls social-icons">
-              <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Adelaide, Australia</li>
-              <li><a href="mailto:jiatong.xia@adelaide.edu.au"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> jiatong.xia@adelaide.edu.au</a></li>
-              <!-- <li><a href="https://github.com/JiatongXia" target="_blank"><i class="fab fa-fw fa-github" aria-hidden="true"></i> https://github.com/JiatongXia</a></li> -->
-              <li><a href="https://scholar.google.com/citations?user=cYj4PTUAAAAJ&hl=en&oi=ao" target="_blank"><i class="fas fa-fw fa-graduation-cap"></i> Google Scholar</a></li>
-            </ul>
-          </div>
+    <header class="hero" id="top">
+      <canvas class="hero-floor" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <div class="hero-id" itemscope itemtype="http://schema.org/Person">
+          <img class="hero-photo" src="img/pic.jpg" alt="Jiatong Xia" itemprop="image">
+          <h1 class="hero-name" itemprop="name">Jiatong Xia</h1>
+          <p class="hero-role">Ph.D. student at the <a href="https://www.adelaide.edu.au/aiml/" target="_blank" rel="noopener">Australian Institute of Machine Learning (AIML)</a>, Adelaide University</p>
+          <ul class="hero-links">
+            <li><a href="mailto:jiatong.xia@adelaide.edu.au"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i>jiatong.xia@adelaide.edu.au</a></li>
+            <li><a href="https://scholar.google.com/citations?user=cYj4PTUAAAAJ&hl=en&oi=ao" target="_blank" rel="noopener"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a></li>
+            <!-- <li><a href="https://github.com/JiatongXia" target="_blank" rel="noopener"><i class="fab fa-fw fa-github" aria-hidden="true"></i>GitHub</a></li> -->
+            <li><span><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i>Adelaide, Australia</span></li>
+          </ul>
+          <p class="callout">I'm looking for industrial internship, feel free to <a href="mailto:jiatong.xia@adelaide.edu.au">reach out</a>!</p>
+        </div>
+        <div class="hero-bio">
+          <h2 id="Biography" class="hero-heading">About Me</h2>
+          <p>
+              I am currently a Ph.D. student at <a href="https://www.adelaide.edu.au/aiml/" target="_blank">Australian Institute of Machine Learning</a> (AIML), <a href="https://adelaideuni.edu.au/" target="_blank">Adelaide University</a>, where I also obtained my MPhil degree here in 2024 supervised by Prof. <a href="https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/" target="_blank">Lingqiao Liu</a>, Dr. Libo Sun and Prof. <a href="https://cs.adelaide.edu.au/~ianr/" target="_blank">Ian Reid</a>. 
+              Before joining AIML, I received my bachelor's degree from Beijing University of Posts and Telecommunications (BUPT) in 2022. 
+              <br>
+              <br>
+              My research focuses on <b>world modeling for embodied intelligence</b>, aiming to develop scalable, realistic, and interactive virtual environments that support embodied learning, especially for <b>robot-use agents (RUAs)</b>. I am particularly interested in generative inverse graphics, physics-based simulation, and world models as neural simulators, as well as how intelligent agents can autonomously construct and improve these environments. My long-term vision is <b>Embodied Virtual-to-Real Agents (EVA)</b>, where RUAs first self-improve in virtual worlds scaled from real-world data until they can transfer to the real world, and then keep improving in both worlds as real-world data flows back into simulation.
+          </p>
         </div>
       </div>
-      
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text" >
-            <p></p>
-            <h5 id="Biography">About Me</h5>
-            <p>
-                I am currently a Ph.D. student at <a href="https://www.adelaide.edu.au/aiml/" target="_blank">Australian Institute of Machine Learning</a> (AIML), <a href="https://adelaideuni.edu.au/" target="_blank">Adelaide University</a>, where I also obtained my MPhil degree here in 2024 supervised by Prof. <a href="https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/" target="_blank">Lingqiao Liu</a>, Dr. Libo Sun and Prof. <a href="https://cs.adelaide.edu.au/~ianr/" target="_blank">Ian Reid</a>. 
-                Before joining AIML, I received my bachelor's degree from Beijing University of Posts and Telecommunications (BUPT) in 2022. 
-                <br>
-                <br>
-                My research focuses on <b>world modeling for embodied intelligence</b>, aiming to develop scalable, realistic, and interactive virtual environments that support embodied learning, especially for <b>robot-use agents (RUAs)</b>. I am particularly interested in generative inverse graphics, physics-based simulation, and world models as neural simulators, as well as how intelligent agents can autonomously construct and improve these environments. My long-term vision is <b>Embodied Virtual-to-Real Agents (EVA)</b>, where RUAs first self-improve in virtual worlds scaled from real-world data until they can transfer to the real world, and then keep improving in both worlds as real-world data flows back into simulation.
-            </p>
+    </header>
+
+    <main class="wrap">
+          <section class="page__content" itemprop="text">
+            <h5 id="Vision">Research Vision</h5>
 
             <div class="rv" role="figure" aria-label="Research vision: Embodied Virtual-to-Real Agents (EVA). Self-improving embodied agents transfer from the virtual world to the real world, and real-world data flows back (real-to-sim) to scale the virtual world. The virtual world is built by world modeling: generative inverse graphics builds physics-based simulations with explicit state, and neural simulation provides world models with implicit state.">
-              <div class="rv-kicker">Research Vision</div>
               <div class="rv-title">Embodied Virtual-to-Real Agents <span>(EVA)</span></div>
               <div class="rv-lede">From virtual agency to physical intelligence</div>
 
@@ -177,163 +129,92 @@
               </div>
             </div>
 
-            <p>
-                <b>I'm looking for industrial internship, feel free to reach out!</b>
-            </p>
-
-
             <h5 id="Publications">Publications</h5>
+            <p class="pub-note"><sup>*</sup> Equal contribution</p>
 
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <img src="works/parts-by-boundaries/teaser_thumb.jpg" align="center">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation</h6>
-                <p style="font-size:15px;">
-                  Junlin Hao<sup>*</sup>, <b>Jiatong Xia<sup>*</sup></b>, Xibin Song, Senbo Wang, Zongming Guo, Pan Ji, Xinggong Zhang
-                  <br>
-                  In Submission
-                  <br>
-                  <a href="https://jiatongxia.github.io/parts-by-boundaries/" target="_blank">[Project]</a>
-                </p>
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag is-pending">In submission</span><img src="works/parts-by-boundaries/teaser_thumb.jpg" alt="Parts by Boundaries teaser" loading="lazy"></div>
+              <div class="pub-body">
+                <h6 class="pub-title">Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation</h6>
+                <p class="pub-authors">Junlin Hao<sup>*</sup>, <b>Jiatong Xia<sup>*</sup></b>, Xibin Song, Senbo Wang, Zongming Guo, Pan Ji, Xinggong Zhang</p>
+                <p class="pub-venue">In Submission</p>
+                <p class="pub-links"><a href="https://jiatongxia.github.io/parts-by-boundaries/" target="_blank" rel="noopener">Project</a></p>
               </div>
             </div>
 
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <img src="works/points-to-3d/teaser.jpg" align="center">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Points-to-3D: Structure-Aware 3D Generation with Point Cloud Priors</h6>
-                <p style="font-size:15px;">
-                  <b>Jiatong Xia<sup>*</sup></b>, Zicheng Duan<sup>*</sup>, Anton van den Hengel, Lingqiao Liu
-                  <br>
-                  IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026
-                  <br>
-                  <a href="./points2-3D/points_to_3d.pdf" target="_blank">[Paper]</a> <a href="https://jiatongxia.github.io/points2-3D/" target="_blank">[Project]</a> 
-                </p>
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag">CVPR 2026</span><img src="works/points-to-3d/teaser.jpg" alt="Points-to-3D teaser" loading="lazy"></div>
+              <div class="pub-body">
+                <h6 class="pub-title">Points-to-3D: Structure-Aware 3D Generation with Point Cloud Priors</h6>
+                <p class="pub-authors"><b>Jiatong Xia<sup>*</sup></b>, Zicheng Duan<sup>*</sup>, Anton van den Hengel, Lingqiao Liu</p>
+                <p class="pub-venue">IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
+                <p class="pub-links"><a href="./points2-3D/points_to_3d.pdf" target="_blank" rel="noopener">Paper</a> <a href="https://jiatongxia.github.io/points2-3D/" target="_blank" rel="noopener">Project</a></p>
               </div>
             </div>
 
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <video width=95% autoplay muted loop>
-                  <source src="works/Training-Free/teaser.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Training-Free Instance-Aware 3D Scene Reconstruction and Diffusion-Based View Synthesis from Sparse Images</h6>
-                <p style="font-size:15px;">
-                  <b>Jiatong Xia</b>, Lingqiao Liu
-                  <br>
-                  SIGGRAPH Asia, 2025
-                  <br>
-                  <a href="https://dl.acm.org/doi/10.1145/3757377.3763977" target="_blank">[Paper]</a> <a href="https://jiatongxia.github.io/TID3R/" target="_blank">[Project]</a> 
-                </p>
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag">SIGGRAPH Asia 2025</span><video autoplay muted loop playsinline><source src="works/Training-Free/teaser.mp4" type="video/mp4"></video></div>
+              <div class="pub-body">
+                <h6 class="pub-title">Training-Free Instance-Aware 3D Scene Reconstruction and Diffusion-Based View Synthesis from Sparse Images</h6>
+                <p class="pub-authors"><b>Jiatong Xia</b>, Lingqiao Liu</p>
+                <p class="pub-venue">SIGGRAPH Asia, 2025</p>
+                <p class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3757377.3763977" target="_blank" rel="noopener">Paper</a> <a href="https://jiatongxia.github.io/TID3R/" target="_blank" rel="noopener">Project</a></p>
               </div>
             </div>
 
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <video width=95% autoplay muted loop>
-                  <source src="works/LiveWorld/oos.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models</h6>
-                <p style="font-size:15px;">
-                  Zicheng Duan<sup>*</sup>, <b>Jiatong Xia<sup>*</sup></b>,  Zeyu Zhang<sup>*</sup>,  Wenbo Zhang, Gengze Zhou, Chenhui Gou, Yefei He, Feng Chen, Xinyu Zhang, Lingqiao Liu
-                  <br>
-                  European Conference on Computer Vision (ECCV), 2026
-                  <br>
-                  <a href="https://arxiv.org/abs/2603.07145" target="_blank">[Paper]</a><a href="https://zichengduan.github.io/LiveWorld/index.html" target="_blank">[Project]</a> 
-                </p>
-              </div>
-            </div>
-            
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <video width=95% autoplay muted loop>
-                  <source src="works/close-up/close-up.mp4" type="video/mp4">
-                </video>
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Enhancing close-up novel view synthesis via pseudo-labeling</h6>
-                <p style="font-size:15px;">
-                  <b>Jiatong Xia<sup>*</sup></b>, Libo Sun<sup>*</sup>, Lingqiao Liu
-                  <br>
-                  AAAI Conference on Artificial Intelligence (AAAI), 2025
-                  <br>
-                  <a href="https://arxiv.org/abs/2503.15908" target="_blank">[Paper]</a><a href="https://github.com/JiatongXia/Pseudo-Labeling" target="_blank">[Code]</a>
-                </p>
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag">ECCV 2026</span><video autoplay muted loop playsinline><source src="works/LiveWorld/oos.mp4" type="video/mp4"></video></div>
+              <div class="pub-body">
+                <h6 class="pub-title">LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models</h6>
+                <p class="pub-authors">Zicheng Duan<sup>*</sup>, <b>Jiatong Xia<sup>*</sup></b>, Zeyu Zhang<sup>*</sup>, Wenbo Zhang, Gengze Zhou, Chenhui Gou, Yefei He, Feng Chen, Xinyu Zhang, Lingqiao Liu</p>
+                <p class="pub-venue">European Conference on Computer Vision (ECCV), 2026</p>
+                <p class="pub-links"><a href="https://arxiv.org/abs/2603.07145" target="_blank" rel="noopener">Paper</a> <a href="https://zichengduan.github.io/LiveWorld/index.html" target="_blank" rel="noopener">Project</a></p>
               </div>
             </div>
 
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <img src="works/nonuniform/nonuniform.jpg" align="center">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">Towards high-quality novel view synthesis from nonuniformly distributed input views</h6>
-                <p style="font-size:15px;">
-                  Libo Sun<sup>*</sup>, <b>Jiatong Xia<sup>*</sup></b>, Lingqiao Liu
-                  <br>
-                  IEEE Trans. on Visualization and Computer Graphics (TVCG), 2025
-                  <br>
-                  <a href="https://ieeexplore.ieee.org/document/11250757" target="_blank">[Paper]</a>
-                </p>
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag">AAAI 2025</span><video autoplay muted loop playsinline><source src="works/close-up/close-up.mp4" type="video/mp4"></video></div>
+              <div class="pub-body">
+                <h6 class="pub-title">Enhancing close-up novel view synthesis via pseudo-labeling</h6>
+                <p class="pub-authors"><b>Jiatong Xia<sup>*</sup></b>, Libo Sun<sup>*</sup>, Lingqiao Liu</p>
+                <p class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI), 2025</p>
+                <p class="pub-links"><a href="https://arxiv.org/abs/2503.15908" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/JiatongXia/Pseudo-Labeling" target="_blank" rel="noopener">Code</a></p>
               </div>
             </div>
 
-            <div style="width:100%; display: flex;">
-              <div style="flex: 1.1; display: flex; justify-content: center; align-items: center;">
-                <img src="works/SmartWay/teaser6.jpg" align="center">
-              </div>
-              <div style="flex: 3; padding-left: 2%; padding-right: 1%">
-                <h6 style="font-size:18px;">SmartWay: enhanced waypoint prediction and backtracking for zero-shot vision-and-language navigation</h6>
-                <p style="font-size:15px;">
-                  Xiangyu Shi<sup>*</sup>, Zerui Li<sup>*</sup>, Wenqi Lyu, <b>Jiatong Xia</b>, Feras Dayoub, Yanyuan Qiao, Qi Wu
-                  <br>
-                  IEEE International Conference on Intelligent Robots and Systems (IROS), 2025
-                  <br>
-                  <a href="https://arxiv.org/pdf/2503.10069" target="_blank">[Paper]</a><a href="https://sxyxs.github.io/smartway/" target="_blank">[Project]</a> 
-                </p>
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag">TVCG 2025</span><img src="works/nonuniform/nonuniform.jpg" alt="Nonuniform view synthesis teaser" loading="lazy"></div>
+              <div class="pub-body">
+                <h6 class="pub-title">Towards high-quality novel view synthesis from nonuniformly distributed input views</h6>
+                <p class="pub-authors">Libo Sun<sup>*</sup>, <b>Jiatong Xia<sup>*</sup></b>, Lingqiao Liu</p>
+                <p class="pub-venue">IEEE Trans. on Visualization and Computer Graphics (TVCG), 2025</p>
+                <p class="pub-links"><a href="https://ieeexplore.ieee.org/document/11250757" target="_blank" rel="noopener">Paper</a></p>
               </div>
             </div>
 
-  
+            <div class="pub">
+              <div class="pub-media"><span class="pub-tag">IROS 2025</span><img src="works/SmartWay/teaser6.jpg" alt="SmartWay teaser" loading="lazy"></div>
+              <div class="pub-body">
+                <h6 class="pub-title">SmartWay: enhanced waypoint prediction and backtracking for zero-shot vision-and-language navigation</h6>
+                <p class="pub-authors">Xiangyu Shi<sup>*</sup>, Zerui Li<sup>*</sup>, Wenqi Lyu, <b>Jiatong Xia</b>, Feras Dayoub, Yanyuan Qiao, Qi Wu</p>
+                <p class="pub-venue">IEEE International Conference on Intelligent Robots and Systems (IROS), 2025</p>
+                <p class="pub-links"><a href="https://arxiv.org/pdf/2503.10069" target="_blank" rel="noopener">Paper</a> <a href="https://sxyxs.github.io/smartway/" target="_blank" rel="noopener">Project</a></p>
+              </div>
+            </div>
 
-            <h5 id="Invited Talks">Invited Talks</h5>
+            <h5 id="Talks">Invited Talks</h5>
 
-             </table>
-                <table
-                  style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-                  <tbody>
-                    <tr>
-                      <td style="padding:20px;width:30%;vertical-align:middle">
-                        <!-- <a href="images/DICTA2025_talk.pdf"> -->
-                          <img src="img/dicta2025-logo-transparent-small.png" alt="DICTA2025 Talk" width="300">
-                        <!-- </a> -->
-                      </td>
-                      <td width="70%" valign="middle">
-                        <papertitle>Point-cloud–centric paradigm for general 3D scene and asset generation</papertitle>
-                        <!-- <br> -->
-                        <p>Invited talk at DICTA2025 workshop: <a href="https://zhangxinyu-xyz.github.io/vgm-dicta2025/">Visual Generative Models: Past, Present, and Future</a></p>
-                        <!-- <br> [<a href="images/DICTA2025_talk.pdf">Slides</a>] -->
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-
-
+            <div class="pub">
+              <div class="pub-media"><img src="img/dicta2025-logo-transparent-small.png" alt="DICTA 2025" loading="lazy"></div>
+              <div class="pub-body">
+                <h6 class="pub-title">Point-cloud–centric paradigm for general 3D scene and asset generation</h6>
+                <p class="pub-venue">Invited talk at DICTA2025 workshop: <a href="https://zhangxinyu-xyz.github.io/vgm-dicta2025/" target="_blank" rel="noopener">Visual Generative Models: Past, Present, and Future</a></p>
+                <!-- <p class="pub-links"><a href="images/DICTA2025_talk.pdf">Slides</a></p> -->
+              </div>
+            </div>
 
           </section>
-          <!-- <footer class="page__meta"></footer> -->
-        </div>
-      </article>
-    </div>
+    </main>
 
     <div class="page__footer">
       <footer>
@@ -341,5 +222,35 @@
         <div class="page__footer-copyright">Thanks for the templates from <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></div>
     </div>
 
+    <script>
+      /* Hero background: a point-cloud ground plane drawn in perspective, with a gentle terrain wave. */
+      (function () {
+        var canvas = document.querySelector('.hero-floor');
+        if (!canvas || !canvas.getContext) return;
+        function draw() {
+          var dpr = window.devicePixelRatio || 1, w = canvas.clientWidth, h = canvas.clientHeight;
+          if (!w || !h) return;
+          canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+          var g = canvas.getContext('2d');
+          g.setTransform(dpr, 0, 0, dpr, 0, 0);
+          g.clearRect(0, 0, w, h);
+          var focal = Math.max(w, 700) * 0.55, camHeight = 1.5, horizon = h * 0.04, cx = w / 2, far = 40;
+          for (var z = 3; z < far; z += 0.55) {
+            var fade = 1 - z / far;
+            g.fillStyle = 'rgba(39, 107, 135, ' + (0.05 + 0.5 * fade).toFixed(3) + ')';
+            var r = Math.max(0.6, 2.1 / Math.sqrt(z));
+            for (var x = -56; x <= 56; x += 0.3) {
+              var lift = 0.2 * Math.sin(x * 0.33 + z * 0.45) * Math.cos(z * 0.21 - x * 0.05);
+              var sx = cx + focal * x / z, sy = horizon + focal * (camHeight - lift) / z;
+              if (sx < -4 || sx > w + 4 || sy > h + 4) continue;
+              g.beginPath(); g.arc(sx, sy, r, 0, 6.2832); g.fill();
+            }
+          }
+        }
+        draw();
+        var t;
+        window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(draw, 120); });
+      })();
+    </script>
   </body>
 </html>
