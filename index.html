@@ -25,6 +25,54 @@
     <link rel="stylesheet" href="assets/css/academicons.css"/>
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" integrity="sha512-MoRNloxbStBcD8z3M/2BmnT+rg4IsMxPkXaGh2zD6LGNNFE80W3onsAhRcMAMrSoyWL9xD7Ert0men7vR8LUZg==" crossorigin="anonymous">
     <meta http-equiv="cleartype" content="on">
+    <style>
+      /* Research vision diagram */
+      .rv { margin: 0 0 1.6em; padding: 1.3em 1.3em 1.2em; border: 1px solid #e5e8ea; border-radius: 12px; background: #fff; text-align: center; color: #494e52; line-height: 1.35; }
+      .rv svg { display: block; flex: none; overflow: visible; }
+      .rv-kicker { font-size: .68em; letter-spacing: .1em; text-transform: uppercase; color: #8b9196; }
+      .rv-title { margin-top: .2em; font-size: 1.4em; font-weight: 600; color: #2b2f33; }
+      .rv-title span { font-weight: 400; color: #8b9196; }
+      .rv-lede { margin: .2em 0 .9em; font-size: .78em; color: #5d6368; }
+      .rv-world { padding: .75em 1em; border-radius: 12px; }
+      .rv-real { border: 1px solid #f1dcc8; background: #fdf4ec; }
+      .rv-virtual { border: 1px solid #d5e9f1; background: #eff7fa; }
+      .rv-virtual > .rv-kicker { color: #276b87; }
+      .rv-world-title { margin-top: .1em; font-size: 1.1em; font-weight: 600; color: #2b2f33; }
+      .rv-world-sub { margin-top: .15em; font-size: .78em; color: #5d6368; }
+      .rv-mid { display: grid; grid-template-columns: 1fr minmax(0, 1.85fr) 1fr; align-items: center; gap: .6em; margin: .5em 0; }
+      .rv-flow { display: flex; align-items: center; gap: .55em; font-size: .72em; color: #8b9196; }
+      .rv-flow-up { justify-content: flex-end; }
+      .rv-flow-down { justify-content: flex-start; }
+      .rv-flow small { display: block; margin-top: .3em; font-size: .92em; }
+      .rv-pill { display: inline-block; padding: .3em .85em; border: 1px solid #e1e6e9; border-radius: 999px; background: #fff; font-size: 1.1em; font-weight: 600; color: #5d6368; white-space: nowrap; }
+      .rv-pill-v2r { background: linear-gradient(90deg, #e6f2f8, #fdeee1); color: #3d4246; }
+      .rv-v { color: #276b87; }
+      .rv-r { color: #a8521b; }
+      .rv-agent { padding: .7em .8em; border: 1px solid #e5e8ea; border-radius: 10px; background: #fff; }
+      .rv-agent-title { font-size: .95em; font-weight: 600; color: #2b2f33; }
+      .rv-sims { display: grid; grid-template-columns: 2fr 1fr; gap: .6em; margin-top: .7em; }
+      .rv-group { display: flex; flex-direction: column; padding: .5em; border: 1px dashed #c6dde7; border-radius: 10px; }
+      .rv-group-label { margin-bottom: .45em; font-size: .62em; letter-spacing: .1em; text-transform: uppercase; color: #6b93a4; }
+      .rv-group-row { display: flex; flex: 1; align-items: stretch; gap: .35em; }
+      .rv-group-row > .rv-pillar, .rv-group > .rv-pillar { flex: 1; }
+      .rv-group-row svg { align-self: center; color: #9dbccb; }
+      .rv-pillar { display: flex; flex-direction: column; justify-content: center; padding: .65em .55em; border-radius: 8px; background: #fff; }
+      .rv-pillar-title { font-size: .8em; font-weight: 600; color: #2b2f33; }
+      .rv-pillar-sub { margin-top: .2em; font-size: .72em; color: #6b7176; }
+      @media (max-width: 600px) {
+        .rv { padding: 1.1em .8em 1em; }
+        .rv-title { font-size: 1.2em; }
+        .rv-mid { grid-template-columns: 1fr 1.45fr 1fr; gap: .35em; }
+        .rv-flow.rv-flow-up { flex-direction: column-reverse; }
+        .rv-agent-title { font-size: .85em; }
+        .rv-flow { flex-direction: column; gap: .3em; font-size: .62em; }
+        .rv-pill { padding: .25em .55em; white-space: normal; }
+        .rv-agent { padding: .6em .45em; }
+        .rv-sims { grid-template-columns: 1fr; }
+        .rv-group-row { flex-direction: column; }
+        .rv-group-row svg { margin: .1em 0; transform: rotate(90deg); }
+      }
+    </style>
 
     <!-- <link rel="stylesheet" href="https://academicpages.github.io/assets/css/academicons.css"/> -->
     <!-- <script type="text/x-mathjax-config">
@@ -81,9 +129,54 @@
                 Before joining AIML, I received my bachelor's degree from Beijing University of Posts and Telecommunications (BUPT) in 2022. 
                 <br>
                 <br>
-                My research focuses on 3D computer vision, spanning reconstruction, perception, and especially <b>3D content generation</b>. I have developed a deep understanding of the core problems in 3D generation, including <i style="font-size: 1.08em;">geometry</i>, <i style="font-size: 1.08em;">texture</i>, and <i style="font-size: 1.08em;">topology</i> generation, as well as <i style="font-size: 1.08em;">part-aware decomposition</i>. Beyond this, I am exploring how 3D generation can be integrated into world models and real-to-sim pipelines, with a strong interest in building scalable and realistic environments for robotics research.
-                <br>
-                <br>
+                My research focuses on <b>world modeling for embodied intelligence</b>, aiming to develop scalable, realistic, and interactive virtual environments that support embodied learning. I am particularly interested in generative inverse graphics, physics-based simulation, and world models as neural simulators, as well as how intelligent agents can autonomously construct and improve these environments. My long-term vision is to build virtual worlds that keep improving from agents' real-world experience, so that embodied agents trained in them can make the <b>virtual-to-real leap</b> toward physical intelligence.
+            </p>
+
+            <div class="rv" role="figure" aria-label="Research vision: Embodied Virtual-to-Real Agents (EVA). Self-improving embodied agents transfer from the virtual world to the real world, and their real-world experience flows back (real-to-sim) to improve the virtual world. The virtual world is built by world modeling: generative inverse graphics builds physics-based simulations with explicit state, and neural simulation provides world models with implicit state.">
+              <div class="rv-kicker">Research Vision</div>
+              <div class="rv-title">Embodied Virtual-to-Real Agents <span>(EVA)</span></div>
+              <div class="rv-lede">From virtual agency to physical intelligence</div>
+
+              <div class="rv-world rv-real">
+                <div class="rv-world-title">Real World</div>
+              </div>
+
+              <div class="rv-mid">
+                <div class="rv-flow rv-flow-up">
+                  <div><span class="rv-pill rv-pill-v2r"><span class="rv-v">Virtual</span>-to-<span class="rv-r">Real</span></span><small>agents transfer</small></div>
+                  <svg width="14" height="44" viewBox="0 0 14 44" aria-hidden="true"><defs><linearGradient id="rvGradUp" gradientUnits="userSpaceOnUse" x1="0" y1="44" x2="0" y2="0"><stop offset="0" stop-color="#84bad0"/><stop offset="1" stop-color="#e0a272"/></linearGradient></defs><path d="M7 43V2M2 7l5-5 5 5" fill="none" stroke="url(#rvGradUp)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <div class="rv-agent">
+                  <div class="rv-agent-title">Self-Improving Embodied Agents</div>
+                </div>
+                <div class="rv-flow rv-flow-down">
+                  <svg width="14" height="44" viewBox="0 0 14 44" aria-hidden="true"><defs><linearGradient id="rvGradDown" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="44"><stop offset="0" stop-color="#e0a272"/><stop offset="1" stop-color="#84bad0"/></linearGradient></defs><path d="M7 1v41M2 37l5 5 5-5" fill="none" stroke="url(#rvGradDown)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <div><span class="rv-pill">Real-to-Sim</span><small>experience flows back</small></div>
+                </div>
+              </div>
+
+              <div class="rv-world rv-virtual">
+                <div class="rv-kicker">Virtual World</div>
+                <div class="rv-world-title">World Modeling</div>
+                <div class="rv-world-sub">Building virtual worlds that keep improving</div>
+                <div class="rv-sims">
+                  <div class="rv-group">
+                    <div class="rv-group-label">Explicit state</div>
+                    <div class="rv-group-row">
+                      <div class="rv-pillar"><div class="rv-pillar-title">Generative Inverse Graphics</div><div class="rv-pillar-sub">3D reconstruction &amp; generation</div></div>
+                      <svg width="20" height="12" viewBox="0 0 20 12" aria-hidden="true"><path d="M1 6h17M13.5 1.5 18 6l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <div class="rv-pillar"><div class="rv-pillar-title">Physics-based Simulation</div><div class="rv-pillar-sub">Simulation-ready physical worlds</div></div>
+                    </div>
+                  </div>
+                  <div class="rv-group">
+                    <div class="rv-group-label">Implicit state</div>
+                    <div class="rv-pillar"><div class="rv-pillar-title">Neural Simulation</div><div class="rv-pillar-sub">World models as simulators</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p>
                 <b>I'm looking for industrial internship, feel free to reach out!</b>
             </p>
 
