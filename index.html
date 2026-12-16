@@ -25,6 +25,8 @@
     <link rel="stylesheet" href="assets/css/academicons.css"/>
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" integrity="sha512-MoRNloxbStBcD8z3M/2BmnT+rg4IsMxPkXaGh2zD6LGNNFE80W3onsAhRcMAMrSoyWL9xD7Ert0men7vR8LUZg==" crossorigin="anonymous">
     <link rel="stylesheet" href="assets/css/site.css">
+    <link rel="stylesheet" href="assets/css/lab.css">
+    <script type="module" src="assets/js/lab.js"></script>
     <meta http-equiv="cleartype" content="on">
 
     <!-- <link rel="stylesheet" href="https://academicpages.github.io/assets/css/academicons.css"/> -->
@@ -42,7 +44,7 @@
       <div class="container">
         <div class="collapse navbar-collapse text-left" id="navbarNav">
           <ul class="navbar-nav mr-auto flex-nowrap">
-            <li class="nav-item"><a class="nav-link nav-home" href="#top"><b>Jiatong Xia</b></a></li>
+            <li class="nav-item"><a class="nav-link nav-home" href="#top" aria-label="Jiatong Xia"><svg width="26" height="28" viewBox="0 0 28 30" fill="none" aria-hidden="true"><path d="M14 1 27 8 14 15 1 8Z" fill="#93c5d4"/><path d="M1 10.5 13 17v12L1 22.5Z" fill="#184d69"/><path d="M27 10.5 15 17v12l12-6.5Z" fill="#367f99"/><path d="M18 19.2 24 16v5l-6 3.3Z" fill="#ffae62"/></svg><b>Jiatong Xia</b></a></li>
           </ul>
           <ul class="navbar-nav nav-sections flex-nowrap">
             <li class="nav-item"><a class="nav-link" href="#Biography">About</a></li>
@@ -56,9 +58,8 @@
     </nav>
     
     <header class="hero" id="top">
-      <canvas class="hero-floor" aria-hidden="true"></canvas>
       <div class="hero-inner">
-        <div class="hero-id" itemscope itemtype="http://schema.org/Person">
+        <div class="hero-id" itemscope itemtype="https://schema.org/Person">
           <img class="hero-photo" src="img/pic.jpg" alt="Jiatong Xia" itemprop="image">
           <h1 class="hero-name" itemprop="name">Jiatong Xia</h1>
           <p class="hero-role">Ph.D. student at the <a href="https://www.adelaide.edu.au/aiml/" target="_blank" rel="noopener">Australian Institute for Machine Learning (AIML)</a>, Adelaide University</p>
@@ -73,8 +74,8 @@
         <div class="hero-bio">
           <h2 id="Biography" class="hero-heading">About Me</h2>
           <p>
-              I am currently a Ph.D. student at the <a href="https://www.adelaide.edu.au/aiml/" target="_blank">Australian Institute for Machine Learning</a> (AIML), <a href="https://adelaideuni.edu.au/" target="_blank">Adelaide University</a>, where I also obtained my MPhil degree in 2024 supervised by Prof. <a href="https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/" target="_blank">Lingqiao Liu</a>, Dr. Libo Sun and Prof. <a href="https://cs.adelaide.edu.au/~ianr/" target="_blank">Ian Reid</a>. 
-              Before joining AIML, I received my bachelor's degree from Beijing University of Posts and Telecommunications (BUPT) in 2022. 
+              I am currently a Ph.D. student at the <a href="https://www.adelaide.edu.au/aiml/" target="_blank">Australian Institute for Machine Learning</a> (AIML), <a href="https://adelaideuni.edu.au/" target="_blank">Adelaide University</a>, where I also obtained my MPhil degree in 2024 supervised by Prof. <a href="https://lingqiao-adelaide.github.io/lingqiaoliu.github.io/" target="_blank">Lingqiao Liu</a>, Dr. Libo Sun and Prof. <a href="https://cs.adelaide.edu.au/~ianr/" target="_blank">Ian Reid</a>.
+              Before joining AIML, I received my bachelor's degree from Beijing University of Posts and Telecommunications (BUPT) in 2022.
               <br>
               <br>
               My research focuses on <b>world modeling for embodied intelligence</b>, aiming to develop scalable, realistic, and interactive virtual environments that support embodied learning, especially for <b>robot-use agents (RUAs)</b>. I am particularly interested in generative inverse graphics, physics-based simulation, and world models as neural simulators, as well as how intelligent agents can autonomously construct and improve these environments. My long-term vision is <b>Embodied Virtual-to-Real Agents (EVA)</b>, where RUAs first self-improve in virtual worlds scaled from real-world data until they can transfer to the real world, and then keep improving in both worlds as real-world data flows back into simulation.
@@ -83,12 +84,12 @@
       </div>
     </header>
 
-    <main class="wrap">
-          <section class="page__content" itemprop="text">
-            <h5 id="Vision">Research Vision</h5>
-
+    <main class="page__content" itemprop="text">
+        <section class="vision-block" aria-labelledby="Vision">
+          <h5 id="Vision">Research Vision</h5>
+          <div class="vision-pair">
             <div class="rv" role="figure" aria-label="Research vision: Embodied Virtual-to-Real Agents (EVA). Self-improving embodied agents transfer from the virtual world to the real world, and real-world data flows back (real-to-sim) to scale the virtual world. The virtual world is built by world modeling: generative inverse graphics builds physics-based simulations with explicit state, and neural simulation provides world models with implicit state.">
-              <div class="rv-title">Embodied Virtual-to-Real Agents <span>(EVA)</span></div>
+              <div class="rv-title"><span class="rv-concept">Embodied Virtual-to-Real</span> Agents <span class="rv-acronym">(EVA)</span></div>
               <div class="rv-lede">From virtual agency to physical intelligence</div>
 
               <div class="rv-world rv-real">
@@ -130,6 +131,35 @@
               </div>
             </div>
 
+            <figure class="lab" aria-label="Robot simulation">
+              <div class="lab-view">
+                <video class="lab-film" muted loop playsinline preload="metadata" poster="img/origin.webp" aria-label="Camera moving along a humanoid robot assembly line">
+                  <source src="assets/media/origin.mp4" type="video/mp4">
+                </video>
+                <canvas hidden aria-label="Humanoid robot. Drag to rotate, use the arrow keys to orbit, or press Home to reset." tabindex="0"></canvas>
+                <button type="button" class="lab-motion" hidden title="Play" aria-label="Play">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.6v12.8L16 10Z"/></svg>
+                </button>
+                <span class="lab-status" role="status"></span>
+              </div>
+              <figcaption hidden>
+                <div class="lab-controls">
+                  <div class="lab-switch" role="group" aria-label="View assembly">
+                    <button type="button" data-view="film" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-4v12l-6-4Z"/></svg>Film</button>
+                    <button type="button" data-view="solid" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm-9 5 9 5 9-5m-9 5v10"/></svg>3D view</button>
+                  </div>
+                  <button type="button" class="lab-play">
+                    <svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></svg><span>Explode</span>
+                  </button>
+                  <button type="button" class="lab-reset" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+                </div>
+                <span class="lab-hint" hidden></span>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="wrap">
             <div class="section-divider" aria-hidden="true"></div>
 
             <h5 id="Projects">Projects</h5>
@@ -238,44 +268,14 @@
               </div>
             </div>
 
-          </section>
+        </section>
     </main>
 
     <div class="page__footer">
       <footer>
         <div class="page__footer-copyright">&copy; 2026 Jiatong Xia</div>
         <div class="page__footer-copyright">Thanks for the templates from <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></div>
+      </footer>
     </div>
-
-    <script>
-      /* Hero background: a point-cloud ground plane drawn in perspective, with a gentle terrain wave. */
-      (function () {
-        var canvas = document.querySelector('.hero-floor');
-        if (!canvas || !canvas.getContext) return;
-        function draw() {
-          var dpr = window.devicePixelRatio || 1, w = canvas.clientWidth, h = canvas.clientHeight;
-          if (!w || !h) return;
-          canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
-          var g = canvas.getContext('2d');
-          g.setTransform(dpr, 0, 0, dpr, 0, 0);
-          g.clearRect(0, 0, w, h);
-          var focal = Math.max(w, 700) * 0.55, camHeight = 1.5, horizon = h * 0.04, cx = w / 2, far = 40;
-          for (var z = 3; z < far; z += 0.55) {
-            var fade = 1 - z / far;
-            g.fillStyle = 'rgba(39, 107, 135, ' + (0.05 + 0.5 * fade).toFixed(3) + ')';
-            var r = Math.max(0.6, 2.1 / Math.sqrt(z));
-            for (var x = -56; x <= 56; x += 0.3) {
-              var lift = 0.2 * Math.sin(x * 0.33 + z * 0.45) * Math.cos(z * 0.21 - x * 0.05);
-              var sx = cx + focal * x / z, sy = horizon + focal * (camHeight - lift) / z;
-              if (sx < -4 || sx > w + 4 || sy > h + 4) continue;
-              g.beginPath(); g.arc(sx, sy, r, 0, 6.2832); g.fill();
-            }
-          }
-        }
-        draw();
-        var t;
-        window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(draw, 120); });
-      })();
-    </script>
   </body>
 </html>
