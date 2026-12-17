@@ -41,13 +41,12 @@ a:focus-visible { outline: 2px solid var(--virtual); outline-offset: 2px; border
 .hero-photo { display: block; width: 116px; height: 116px; margin-bottom: 1.1rem; border: 4px solid #fff; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--line), 0 14px 30px -16px rgba(39, 107, 135, .55); }
 .hero-name { margin: 0 0 .3em; font-size: 2.2rem; font-weight: 600; line-height: 1.1; letter-spacing: -.02em; color: var(--ink); }
 .hero-role { margin: 0 0 1em; font-size: .92rem; line-height: 1.5; color: var(--muted); }
-.hero-role, .hero .callout { text-wrap: balance; }
-.hero-links { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0 0 1.1em; padding: 0; list-style: none; }
+.hero-role { text-wrap: balance; }
+.hero-links { display: flex; flex-wrap: wrap; gap: .45rem; margin: 0; padding: 0; list-style: none; }
 .hero-links li { margin: 0; }
 .hero-links a, .hero-links span { display: inline-flex; align-items: center; gap: .45em; padding: .34em .85em; border: 1px solid var(--line); border-radius: 999px; background: rgba(255, 255, 255, .9); font-size: .78rem; font-weight: 500; color: var(--text); transition: color .15s, border-color .15s; }
 .hero-links a:hover { border-color: #cfe0e8; color: var(--virtual); text-decoration: none; }
 .hero-links i { color: var(--virtual); }
-.hero .callout { font-size: .85rem; }
 .hero-heading { margin: .2em 0 .8em; scroll-margin-top: 80px; font-size: 1.4rem; font-weight: 600; letter-spacing: -.01em; color: var(--ink); }
 .hero-heading::after { content: ""; display: block; width: 34px; height: 3px; margin-top: .4em; border-radius: 2px; background: linear-gradient(90deg, var(--virtual) 50%, var(--real) 50%); }
 .hero-bio p { margin: 0; font-size: .95rem; line-height: 1.7; color: var(--text); }
@@ -68,11 +67,6 @@ a:focus-visible { outline: 2px solid var(--virtual); outline-offset: 2px; border
   mask: radial-gradient(circle at 4px 4px, #000 1.6px, transparent 2.1px) 0 0 / 14px 8px repeat-x, linear-gradient(90deg, transparent, #000 18%, #000 82%, transparent);
   mask-composite: intersect; }
 .page__content .section-divider + h5 { margin-top: 1.6em; }
-
-/* ---- Internship note (in the hero) ---- */
-.callout { display: inline-block; margin: 0; padding: .7em 1.1em; border: 1px solid #f1dcc8; border-radius: 10px; background: var(--real-tint); color: var(--ink); font-weight: 600; line-height: 1.5; }
-.callout::before { content: ""; display: inline-block; width: .5em; height: .5em; margin-right: .6em; border-radius: 50%; background: var(--real); vertical-align: .08em; }
-.callout a { color: var(--real); text-decoration: underline; text-underline-offset: 2px; }
 
 /* ---- Publications and talks ---- */
 .page__content .pub-note { margin: -.4em 0 .6em; font-size: .8em; color: var(--muted); }
