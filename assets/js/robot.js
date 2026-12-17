@@ -118,7 +118,6 @@ export async function createViewer(canvas, reduced) {
   },{passive:false});
   function reset() {
     Object.assign(orbit,home);
-    current=target=0;
     showFrame();
   }
   canvas.addEventListener('keydown',e => {
