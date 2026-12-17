@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <title>Jiatong Xia</title>
+  <defs>
+    <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="45" y2="62">
+      <stop stop-color="#1B4154"/>
+      <stop offset="1" stop-color="#081D2B"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="96" y1="23" x2="61" y2="90">
+      <stop stop-color="#1698AC"/>
+      <stop offset="1" stop-color="#075974"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ink)" d="M0 21.2 20 9.2 66 36.8 46 48.8 20 33.2 0 45.2ZM0 52.4 20 40.4 40 52.4 0 76.4Z"/>
+  <path fill="url(#blue)" d="M100 78.8 80 90.8 34 63.2 54 51.2 80 66.8 100 54.8ZM100 47.6 80 59.6 60 47.6 100 23.6Z"/>
+</svg>

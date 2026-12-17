@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Jiatong Xia</title>
+  <style>
+    .left { fill: #0c2c3e }
+    .right { fill: #067e96 }
+    @media (prefers-color-scheme: dark) {
+      .left { fill: #f0f7fa }
+      .right { fill: #55d3e3 }
+    }
+  </style>
+  <path class="left" d="M0 6 6 2.25 20.8 11.5 14.8 15.25 6 9.75 0 13.5ZM0 16.75 6 13 12 16.75 0 24.25Z"/>
+  <path class="right" d="M32 26 26 29.75 11.2 20.5 17.2 16.75 26 22.25 32 18.5ZM32 15.25 26 19 20 15.25 32 7.75Z"/>
+</svg>

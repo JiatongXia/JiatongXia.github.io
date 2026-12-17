@@ -3,7 +3,9 @@
 #navbar .navbar-collapse { display: flex; justify-content: space-between; min-height: 68px; }
 #navbar .navbar-nav { display: flex; flex-direction: row; margin: 0; padding: 0; list-style: none; }
 #navbar .nav-link { padding: .5rem 0; display: flex; align-items: center; gap: 10px; font-size: .93rem; color: #475661; transition-property: color, background-color; }
-#navbar .nav-home b { font-size: 1.14rem; letter-spacing: -.035em; }
+#navbar .nav-home { gap: 11px; }
+#navbar .nav-mark { display: block; width: 34px; height: auto; }
+#navbar .nav-home b { font-size: 1.14rem; font-weight: 640; letter-spacing: -.04em; }
 #navbar .nav-sections { gap: clamp(16px, 2.45vw, 38px); }
 #navbar .nav-link:hover { color: #166c94; }
 
@@ -98,7 +100,7 @@
   #navbar .nav-home b { display: none; }
   #navbar .nav-sections { gap: clamp(9px,3.1vw,18px); }
   #navbar .nav-link { font-size: clamp(12px,3.33vw,15px); }
-  #navbar .nav-home svg { width: 22px; }
+  #navbar .nav-mark { width: 26px; }
   .vision-block { width: calc(100% - 2.2rem); }
   .page__content #Vision { margin-top: 1.5em; }
   .vision-pair .rv { font-size: 16px; }
